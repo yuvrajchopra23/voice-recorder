@@ -1,0 +1,102 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0c0c0c, #394242);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Recorder card */
+.recorder {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: #fff;
+  max-width: 400px;
+  width: 90%;
+}
+
+/* Title */
+.recorder h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+button {
+  margin: 10px;
+  padding: 12px 26px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+/* Start button - green gradient */
+#startBtn {
+  background: linear-gradient(135deg, #00c853, #64dd17);
+}
+#startBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* Stop button - red gradient */
+#stopBtn {
+  background: linear-gradient(135deg, #d50000, #ff1744);
+}
+#stopBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* Disabled button state */
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Audio player */
+audio {
+  margin-top: 25px;
+  width: 100%;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* Download link */
+#downloadLink {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  background: linear-gradient(135deg, #c7cacb, #48494a);
+  color: #fff;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+#downloadLink:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
